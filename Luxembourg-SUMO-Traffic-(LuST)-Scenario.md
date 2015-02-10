@@ -20,17 +20,50 @@ The community needs a scenario with the following requirements:
 
 # LuST Scenario in numbers
 ## Topology
-![Topology](https://dl.dropboxusercontent.com/u/6655851/Topology.png)
+| | LuSTScenario.net.xml |
+| --- | --- |
+| Area | 155.95 km2 |
+| Total nodes | 2,376 |
+| Total edges | 5,969 |
+| Total length edges | 931.11 km |
+| Total length lanes | 1,571.4 km |
+| Edges with 1 lane | 3,944 |
+| Edges with 2 lanes | 1,188 |
+| Edges with 3 lanes | 764 |
+| Edges with 4 lanes | 78 |
+
 ## Intersections
-![Intersections](https://dl.dropboxusercontent.com/u/6655851/Intersections.png)
+| | LuSTScenario.net.xml |
+| --- | --- |
+| Roundabouts | 39 |
+| Total junctions | 4,341 |
+| Traffic lights | 203 |
+| Unregulated | 16 |
+| Priority | 1,914 |
+| Internal | 1,969 |
+| Dead end | 239 |
+
 ## Inductive Loops
-![Inductive Loops](https://dl.dropboxusercontent.com/u/6655851/IndLoops.png)
+| | LuSTScenario.indLoops.xml |
+| --- | --- |
+| Total number | 3,161 |
+| Highways | 94 |
+| Highway ramps | 225 |
+| Intersections | 2,842 |
+
 ## Traffic Demand over a day
 ![Traffic demand over a day](https://dl.dropboxusercontent.com/u/6655851/Traffic_Demand.png)
+
 ## Bus Routes
-![Bus Routes](https://dl.dropboxusercontent.com/u/6655851/Buses.png)
+| | LuSTScenario.busStops.xml and LuSTScenario.duarouter.busLines.rou.xml |
+| --- | --- |
+| Number of lines | 38 |
+| Bus stops | 563 |
+| Buses per day | 2,336 |
+
 ## Distribution of the trip duration 
 ![Distribution of the trip duration](https://dl.dropboxusercontent.com/u/6655851/distr_trip_duration.png)
+
 ## Distribution of the average speed of the trips 
 ![Distribution of the average speed of the trips](https://dl.dropboxusercontent.com/u/6655851/distr_avg_speed_trips.png)
 
