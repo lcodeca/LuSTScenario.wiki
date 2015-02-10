@@ -1,6 +1,7 @@
 # How to use LuST Scenario
 LuST Scenario can be used as any other standard SUMO scenario.
 The [conf_complete_LuSTScenario.sumo.cfg](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/conf_complete_LuSTScenario.sumo.cfg) file contains all the configuration information and can be used with `sumo -c conf_complete_LuSTScenario.sumo.cfg`.
+
 Concerning the files:
 * [LuSTScenario.net.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.net.xml) is the SUMO net file.
 * [LuSTScenario.vehOnly.rou.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.vehOnly.rou.xml) contains the routes for the vehicles (no buses).
