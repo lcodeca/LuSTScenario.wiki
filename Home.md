@@ -9,3 +9,5 @@ Concerning the files:
 * [vtypes.add.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/vtypes.add.xml) contains the vehicles definition.
 * [LuSTScenario.busStops.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.busStops.xml) contains the bus stops definition.
 * [LuSTScenario.indLoops.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.indLoops.xml) contains the inductive loops definition.
+
+Detailed info: [LuST Scenario in Numbers](https://github.com/lcodeca/LuSTScenario/wiki/Luxembourg-SUMO-Traffic-(LuST)-Scenario)
