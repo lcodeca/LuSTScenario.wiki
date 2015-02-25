@@ -32,6 +32,15 @@ The community needs a scenario with the following requirements:
 | Edges with 3 lanes | 764 |
 | Edges with 4 lanes | 78 |
 
+## Polygons
+![LuST Polygons](https://dl.dropboxusercontent.com/u/6655851/LuST_Polygons.png)
+
+| | LuSTScenario.poly.xml |
+| --- | --- |
+| Total | 14,468 |
+| Buildings | 14,293 |
+| Parking lots | 175 |
+
 ## Intersections
 | | LuSTScenario.net.xml |
 | --- | --- |
