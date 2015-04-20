@@ -37,9 +37,9 @@ The community needs a scenario with the following requirements:
 
 | | LuSTScenario.poly.xml |
 | --- | --- |
-| Total | 14,468 |
-| Buildings | 14,293 |
-| Parking lots | 175 |
+| Total | 14,171 |
+| Buildings | 13,553 |
+| Parking lots | 618 |
 
 ## Intersections
 | | LuSTScenario.net.xml |
