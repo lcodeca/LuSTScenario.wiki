@@ -64,6 +64,9 @@ The community needs a scenario with the following requirements:
 ![Traffic demand over a day](https://dl.dropboxusercontent.com/u/6655851/Traffic_Demand.png)
 
 ## Bus Routes
+The edges in red represent the area covered by the bus routes.
+![Coverage of the bus routes](https://dl.dropboxusercontent.com/u/6655851/bus_coverage.png)
+
 | | LuSTScenario.busStops.xml and LuSTScenario.duarouter.busLines.rou.xml |
 | --- | --- |
 | Number of lines | 38 |
