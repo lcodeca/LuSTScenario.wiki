@@ -1,5 +1,5 @@
 # Multithreads
-_**A special thank to Stefan Neumeier**_
+_**A special thank to Stefan Neumeier (Technische Hochschule Ingolstadt)**_
 
 ## Changes in the configure file
 By adding the line `<device.rerouting.threads value="X" />` and replacing X with the number of threads to use, sumo will use threads for parallel computation of rerouting. 
