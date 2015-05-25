@@ -46,44 +46,50 @@ There was also a configuration with 31 cores tested, to have the full utilisatio
 It has to be said, that using multiple threads lead to non-deterministic results, as it is non-deterministic which thread calculates the next step.
 Results of the measurements showed up:
 
-Running the simulation multiple times on a server (4 cores) using 1 thread always led to the result:       
+Running the simulation multiple times on a server (4 cores) using 1 thread always led to the result:  
+```     
  Inserted: 138361 (Loaded: 138613)         
  Running: 104          
  Waiting: 252           
-Teleports: 46 (Collisions: 5, Jam: 10, Yield: 11, Wrong Lane: 20)            
-Emergency Stops: 8          
+ Teleports: 46 (Collisions: 5, Jam: 10, Yield: 11, Wrong Lane: 20)            
+ Emergency Stops: 8          
+```
 
 The same result can be achieved by using other servers without having the configuration file modified or having the values set to use 0 threads or 1 thread for computing rerouting. Having more than 1 thread for calculating the rerouting, the results are getting non-deterministic.
 
 Running the simulation on the same server (4 cores) using 4 threads led to the results:         
+```
 Run No 1:           
  Inserted: 138361 (Loaded: 138613)          
  Running: 100          
  Waiting: 252          
-Teleports: 97 (Collisions: 3, Jam: 52, Yield: 22, Wrong Lane: 20)          
+ Teleports: 97 (Collisions: 3, Jam: 52, Yield: 22, Wrong Lane: 20)          
 Emergency Stops: 7          
 
 Run No 2:          
-Inserted: 138361 (Loaded: 138613)          
+ Inserted: 138361 (Loaded: 138613)          
  Running: 101          
  Waiting: 252          
-Teleports: 41 (Collisions: 7, Jam: 9, Yield: 6, Wrong Lane: 19)          
+ Teleports: 41 (Collisions: 7, Jam: 9, Yield: 6, Wrong Lane: 19)          
 Emergency Stops: 7          
+```
 
 Running the simulation on another server (32 cores) while using 32 threads led to the results:          
+```
 Run No 1:          
  Inserted: 138361 (Loaded: 138613)          
  Running: 100          
  Waiting: 252          
-Teleports: 47 (Collisions: 2, Jam: 1, Yield: 14, Wrong Lane: 30)          
+ Teleports: 47 (Collisions: 2, Jam: 1, Yield: 14, Wrong Lane: 30)          
 Emergency Stops: 12          
 
 Run No 2:          
  Inserted: 138361 (Loaded: 138613)          
  Running: 96          
  Waiting: 252          
-Teleports: 35 (Collisions: 2, Jam: 1, Yield: 9, Wrong Lane: 23)          
+ Teleports: 35 (Collisions: 2, Jam: 1, Yield: 9, Wrong Lane: 23)          
 Emergency Stops: 9          
+```
 
 As it can be seen, the results differ from run to run by using more than one thread.
 By using no configuration (config file does not contain the threads-parameter, leading to now thread spawning), 0 threads or 1 thread the results are deterministic.
