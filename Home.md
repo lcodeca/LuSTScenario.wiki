@@ -11,7 +11,7 @@ Network file:
 * [LuSTScenario.net.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.net.xml) is the SUMO net file.
 
 Mobility files:
-* [LuSTScenario.internal.mobility.rou.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.internal.mobility.rou.xml) contains the routes for the vehicles (no buses) with soruce, destination, or both of them, internal to the city.
+* LuSTScenario.internal.mobility.*.rou.xml contain the routes for the vehicles (no buses) with soruce, destination, or both of them, internal to the city.
 * [LuSTScenario.external.mobility.rou.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.external.mobility.rou.xml) contains the routes for the vehicles (no buses) with source and destination external to the city.
 * [LuSTScenario.busLines.rou.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.busLines.rou.xml) contains the routes for the buses.
 
@@ -24,6 +24,7 @@ Additional files:
 Miscellanea:
 * [LuSTScenario.osm](https://github.com/lcodeca/LuSTScenario/blob/master/misc/LuSTScenario.osm) contains the OpenStreetMap definition of the network.
 * [LuST.polygons.osm](https://github.com/lcodeca/LuSTScenario/blob/master/misc/LuST.polygons.osm) contains the OpenStreetMap definition of the polygons.
+* *.duarcfg are the files to split and merge the internal mobility. (Reason: 100Mb file size limit.)
 
 ## 24h of Snapshots for the LuST Scenario v1.1 
 [![24h of Snapshots of the LuST Scenario](http://img.youtube.com/vi/JzHCuXCRVcw/0.jpg)](http://www.youtube.com/watch?v=JzHCuXCRVcw)
