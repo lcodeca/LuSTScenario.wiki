@@ -14,6 +14,3 @@ The scenario has been tested with **SUMO 0.23.0**
 
 ### Polygons:
 * fixed the position of more polygons.
-
-### Traffic demand:
-* the new traffic demand improves the three rush hours (morning, lunch and evening).
