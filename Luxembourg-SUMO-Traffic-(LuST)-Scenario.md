@@ -16,7 +16,7 @@ The community needs a scenario with the following requirements:
   * emergency protocols (e.g. allow emergency vehicles to be prioritised)
 
 # Topology
-![LuST Topology](https://github.com/lcodeca/LuSTScenario/wiki/Changelog/img/LuST_Topology.png)
+![LuST Topology](https://github.com/lcodeca/LuSTScenario/wiki/img/LuST_Topology.png)
 
 # LuST Scenario in numbers
 ## Topology
@@ -33,7 +33,7 @@ The community needs a scenario with the following requirements:
 | Edges with 4 lanes | 78 |
 
 ## Polygons
-![LuST Polygons](https://github.com/lcodeca/LuSTScenario/wiki/Changelog/img/LuST_Polygons.png)
+![LuST Polygons](https://github.com/lcodeca/LuSTScenario/wiki/img/LuST_Polygons.png)
 
 | | LuSTScenario.poly.xml |
 | --- | --- |
@@ -61,11 +61,11 @@ The community needs a scenario with the following requirements:
 | Intersections | 2,842 |
 
 ## Traffic Demand over a day
-![Traffic demand over a day](https://github.com/lcodeca/LuSTScenario/wiki/Changelog/img/TrafficDemand24h.png)
+![Traffic demand over a day](https://github.com/lcodeca/LuSTScenario/wiki/img/TrafficDemand24h.png)
 
 ## Bus Routes
 The edges in red represent the area covered by the bus routes.
-![Coverage of the bus routes](https://github.com/lcodeca/LuSTScenario/wiki/Changelog/img/LuST_busCoverage.png)
+![Coverage of the bus routes](https://github.com/lcodeca/LuSTScenario/wiki/img/LuST_busCoverage.png)
 
 | | LuSTScenario.busStops.xml and LuSTScenario.duarouter.busLines.rou.xml |
 | --- | --- |
@@ -74,10 +74,10 @@ The edges in red represent the area covered by the bus routes.
 | Buses per day | 2,336 |
 
 ## Distribution of the trip duration 
-![Distribution of the trip duration](https://github.com/lcodeca/LuSTScenario/wiki/Changelog/img/DistrTripDuration.png)
+![Distribution of the trip duration](https://github.com/lcodeca/LuSTScenario/wiki/img/DistrTripDuration.png)
 
 ## Distribution of the average speed of the trips 
-![Distribution of the average speed of the trips](https://github.com/lcodeca/LuSTScenario/wiki/Changelog/img/DistrAvgSpeed.png)
+![Distribution of the average speed of the trips](https://github.com/lcodeca/LuSTScenario/wiki/img/DistrAvgSpeed.png)
 
 ## Summary REPORT from the SUMO 0.23.0 simulations 
 ###[LuSTScenario.complete.mobility.sumo.cfg](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.complete.mobility.sumo.cfg)
