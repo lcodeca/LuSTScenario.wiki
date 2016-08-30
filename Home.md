@@ -1,34 +1,41 @@
-# How to use LuST Scenario
-LuST Scenario can be used as any other standard SUMO scenario and it can be launched with `sumo -c LuSTScenario.internal.mobility.sumo.cfg`.
+## Luxembourg SUMO Traffic (LuST) Scenario
 
-## Concerning the files:
-Configuration files:
-* [LuSTScenario.complete.mobility.sumo.cfg](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.complete.mobility.sumo.cfg): SUMO configuration file that uses all the mobility traces and all the additional files.
-* [LuSTScenario.complete.wThreads.sumo.cfg](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.complete.wThreads.sumo.cfg): SUMO configuration file that uses all the mobility traces and all the additional files, using threads for the device rerouting. 
-* [LuSTScenario.internal.mobility.sumo.cfg](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.internal.mobility.sumo.cfg): SUMO configuration file that uses only buses and internal mobility traces and all the additional files.
+Contacts: Lara CODECA [codeca@gmail.com], VehicularLab [vehicular-lab@uni.lu]
 
-Network file:
-* [LuSTScenario.net.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.net.xml) is the SUMO net file.
+This project is licensed under the terms of the MIT license.
 
-Mobility files:
-* LuSTScenario.internal.mobility.*.rou.xml contain the routes for the vehicles (no buses) with soruce, destination, or both of them, internal to the city.
-* [LuSTScenario.external.mobility.rou.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.external.mobility.rou.xml) contains the routes for the vehicles (no buses) with source and destination external to the city.
-* [LuSTScenario.busLines.rou.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.busLines.rou.xml) contains the routes for the buses.
+#### Publication:
 
-Additional files:
-* [LuSTScenario.vtypes.add.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.vtypes.add.xml) contains the vehicles definition.
-* [LuSTScenario.busStops.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.busStops.xml) contains the bus stops definition.
-* [LuSTScenario.indLoops.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.indLoops.xml) contains the inductive loops definition.
-* [LuSTScenario.poly.xml](https://github.com/lcodeca/LuSTScenario/blob/master/scenario/LuSTScenario.poly.xml) contains the polygons definition (buildings and parking lots).
+Lara CODECA, Raphael FRANK, Thomas ENGEL. December 2015. *Luxembourg SUMO Traffic (LuST) Scenario: 24 Hours of Mobility for Vehicular Networking Research* in Proceedings of the 7th IEEE Vehicular Networking Conference (VNC15).
 
-Miscellanea:
-* [LuSTScenario.osm](https://github.com/lcodeca/LuSTScenario/blob/master/misc/LuSTScenario.osm) contains the OpenStreetMap definition of the network.
-* [LuST.polygons.osm](https://github.com/lcodeca/LuSTScenario/blob/master/misc/LuST.polygons.osm) contains the OpenStreetMap definition of the polygons.
-* *.duarcfg are the files to split and merge the internal mobility. (Reason: 100Mb file size limit.)
+[Get BibTeX](https://github.com/lcodeca/LuSTScenario/blob/master/BibTeX.bib)
 
-## 24h of Snapshots for the LuST Scenario v1.1 
-[![24h of Snapshots of the LuST Scenario](http://img.youtube.com/vi/JzHCuXCRVcw/0.jpg)](http://www.youtube.com/watch?v=JzHCuXCRVcw)
+#### How To:
+LuST Scenario can be lunched directly with four configuration files.
+* Mobility: shortest path with rerouting.
+  * `sumo -c LuSTScenario.dua.complete.mobility.static.sumocfg` with static traffic lights.
+  * `sumo -c LuSTScenario.dua.complete.mobility.actuated.sumocfg` with actuated traffic lights.
+* Mobility: Dynamic user equilibrium.
+  * `sumo -c LuSTScenario.due.complete.mobility.static.sumocfg` with static traffic lights.
+  * `sumo -c LuSTScenario.due.complete.mobility.actuated.sumocfg` with actuated traffic lights.
 
-##Detailed info: 
-* [Changelog](https://github.com/lcodeca/LuSTScenario/wiki/Changelog)
-* [LuST Scenario in Numbers](https://github.com/lcodeca/LuSTScenario/wiki/Luxembourg-SUMO-Traffic-(LuST)-Scenario)
+*A special thanks to Matěj Kubička [matej@matejk.cz] for his contribution to the network topology.*
+
+***
+
+### Purpose
+The community needs a scenario with the following requirements:
+* It has to be able to support different kinds of traffic demand such as congested or free-flow patterns. 
+* It should support different scenario dimensions. 
+* It has to include different road categories (e.g. residential, arterial and highway). 
+* It should allow multi-modal evaluations. 
+* Is should describe a realistic traffic scenario over one day (i.e. avoid gridlocks and teleportations). 
+
+### Use Cases
+#### ..everything that you can relate with vehicular mobility.
+* Evaluation of different multi-modal strategies for commuters
+* Testing protocols and applications on different scales
+* On-board routing system to provide scenarios with different levels of congestion to test different re-routing algorithms. 
+* Test optimisation algorithms for 
+  * main arterial road (e.g. green waves) 
+  * emergency protocols (e.g. allow emergency vehicles to be prioritised)
