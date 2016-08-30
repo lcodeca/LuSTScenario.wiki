@@ -1,3 +1,5 @@
+# DISCONTINUED (LuST Secnario v1.0)
+
 # Multithreads
 _**A special thank to Stefan Neumeier (Technische Hochschule Ingolstadt)**_
 
